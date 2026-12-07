@@ -54,7 +54,7 @@ const OTHER_COMMUNITIES = [
   { label: "Search for Homes Vegas", href: "https://searchforhomesvegas.com" },
   { label: "Heartland Las Vegas", href: "https://heartlandlasvegas.com" },
   { label: "Green Valley Ranch Insider", href: "https://greenvalleyranchinsider.com" },
-  { label: "Craig Ranch Homes", href: "https://craigranchhomes.com" },
+  { label: "Craig Ranch Homes", href: "https://www.craigranchhomes.com" },
   { label: "Silverstone Ranch Homes", href: "https://silverstoneranchhomes.com" },
 ] as const;
 
